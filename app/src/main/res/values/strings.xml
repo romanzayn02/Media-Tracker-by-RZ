@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Media Tracker by RZ</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_stats">Stats</string>
+    <string name="search_library_hint">Search your library, cast, or genres…</string>
+    <string name="search_tmdb_hint">Search TV series, anime, or movies on TMDB…</string>
+    <string name="empty_library_title">Your Vault is Empty</string>
+    <string name="empty_library_subtitle">Explore trending series, anime, and movies on TMDB to start tracking episodes, ratings, and personal notes offline.</string>
+    <string name="explore_trending_cta">Discover Trending Media</string>
+    <string name="quick_increment_ep">+1 Ep</string>
+    <string name="save_changes">Save Tracking Details</string>
+    <string name="delete_from_library">Remove from Library</string>
+</resources>

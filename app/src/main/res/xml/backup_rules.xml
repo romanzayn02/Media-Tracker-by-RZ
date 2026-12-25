@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="com.rzlabs.watched.prefs.xml" />
+    <exclude domain="file" path="datastore/rz_watched_datastore.preferences_pb" />
+</full-backup-content>
